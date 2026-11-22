@@ -1,0 +1,843 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#092330" />
+    <title>Genética Lab · Aprende experimentando</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="shortcut icon" href="favicon.svg" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-nav">
+      <div class="nav-inner">
+        <a
+          class="brand"
+          href="#inicio"
+          data-route="inicio"
+          aria-label="Genética Lab, ir a inicio"
+          ><span class="brand-icon"
+            ><svg
+              width="29"
+              height="29"
+              viewBox="0 0 32 32"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.3"
+              stroke-linecap="round"
+            >
+              <path
+                d="M8 3c18 6-2 20 16 26M24 3C6 9 26 23 8 29M11 8h10M12 14h8M12 20h8M11 26h10"
+              /></svg></span
+          ><span>genética<small>lab</small></span></a
+        >
+        <button
+          class="mobile-nav-toggle"
+          id="navToggle"
+          aria-expanded="false"
+          aria-controls="navItems"
+        >
+          ☰ Menú
+        </button>
+        <nav class="nav-items" id="navItems" aria-label="Navegación principal">
+          <button class="nav-link active" data-route="inicio">Inicio</button
+          ><button class="nav-link" data-route="aprende">Aprende</button
+          ><button class="nav-link" data-route="humanos">
+            🧑 Genética humana</button
+          ><button class="nav-link" data-route="plantas">
+            🌱 Flores y semillas</button
+          ><button class="nav-link" data-route="laboratorio">Laboratorio</button
+          ><button class="nav-link" data-route="modelos">
+            Tipos de herencia</button
+          ><button class="nav-link" data-route="generaciones">
+            Generaciones</button
+          ><button class="nav-link" data-route="estadisticas">
+            Estadísticas</button
+          ><button class="nav-link" data-route="evaluacion">Evaluación</button>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="page active" id="inicio" aria-labelledby="home-heading">
+        <div class="hero">
+          <div class="hero-inner">
+            <div>
+              <div class="eyebrow" style="color: #b9ed7c">
+                <span class="dot" style="background: #b9ed7c"></span> UN
+                LABORATORIO PARA CURIOSOS
+              </div>
+              <h1 id="home-heading">
+                La genética se entiende <span>experimentando.</span>
+              </h1>
+              <p>
+                Descubre cómo se transmiten los genes, combina alelos y observa
+                qué puede heredar una nueva generación. De la teoría a la
+                práctica, paso a paso.
+              </p>
+              <div class="hero-actions">
+                <button class="btn btn-primary" data-route="laboratorio">
+                  ⚗ Ir al laboratorio <span aria-hidden="true">→</span></button
+                ><button class="btn btn-outline" data-route="humanos">
+                  🧑 Explorar genética humana
+                </button>
+              </div>
+              <div class="hero-stats">
+                <div><b>10</b><small>modelos de cruces</small></div>
+                <div><b>3</b><small>niveles de aprendizaje</small></div>
+                <div><b>100 %</b><small>interactivo</small></div>
+              </div>
+            </div>
+            <div class="hero-graphic" aria-hidden="true">
+              <div class="orbital"></div>
+              <div class="orbital"></div>
+              <svg class="hero-dna" viewBox="0 0 300 390" fill="none">
+                <defs>
+                  <linearGradient id="strandA" x1="0" y1="0" x2="300" y2="0">
+                    <stop stop-color="#C1F27B" />
+                    <stop offset="1" stop-color="#75E0BD" />
+                  </linearGradient>
+                  <linearGradient id="strandB">
+                    <stop stop-color="#64D9C6" />
+                    <stop offset="1" stop-color="#82A9F7" />
+                  </linearGradient>
+                </defs>
+                <g id="rungs" stroke-width="7" stroke-linecap="round"></g>
+                <path
+                  d="M97 12C258 65 42 127 200 195S258 325 97 378"
+                  stroke="url(#strandA)"
+                  stroke-width="16"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M200 12C42 65 258 127 97 195S42 325 200 378"
+                  stroke="url(#strandB)"
+                  stroke-width="16"
+                  stroke-linecap="round"
+                />
+                <g
+                  stroke="#a1e7bf"
+                  stroke-width="7"
+                  stroke-linecap="round"
+                  opacity=".8"
+                >
+                  <path
+                    d="M101 28L196 28M119 68L176 68M193 112L103 112M186 150L113 150M107 193L193 193M119 232L181 232M194 275L104 275M181 313L116 313M104 354L196 354"
+                  />
+                </g>
+                <g fill="#fff">
+                  <circle cx="101" cy="28" r="5" />
+                  <circle cx="193" cy="112" r="5" />
+                  <circle cx="107" cy="193" r="5" />
+                  <circle cx="194" cy="275" r="5" />
+                </g>
+              </svg>
+              <div class="float-label top">
+                <span>●</span> ADN · doble hélice
+              </div>
+              <div class="float-label bottom"><span>✓</span> Cruce Pp × Pp</div>
+            </div>
+          </div>
+        </div>
+        <div class="wrap" style="padding-bottom: 8px">
+          <div class="section-heading">
+            <div class="eyebrow">ELIGE TU MUNDO GENÉTICO</div>
+            <h2>¿Qué herencia quieres investigar?</h2>
+            <p>
+              Dos espacios independientes, con ejemplos y simulaciones adaptados
+              a cada tipo de organismo.
+            </p>
+          </div>
+          <div class="domain-paths">
+            <article class="domain-card human">
+              <div>
+                <span class="tag navy">NUEVO · CUERPO HUMANO</span>
+                <h3>Genética humana</h3>
+                <p>
+                  Descubre semejanzas familiares, rasgos físicos complejos y
+                  cruces de grupos sanguíneos o alelos humanos.
+                </p>
+              </div>
+              <div>
+                <span class="domain-art" aria-hidden="true">🧑🏽‍🦱 🧒🏼 🧑🏻</span
+                ><button class="btn btn-primary" data-route="humanos">
+                  Explorar humanos →
+                </button>
+              </div>
+            </article>
+            <article class="domain-card plants">
+              <div>
+                <span class="tag">EXPERIMENTOS DE MENDEL</span>
+                <h3>Flores y semillas</h3>
+                <p>
+                  Observa el color de las flores, la forma de las semillas y los
+                  cuadros de Punnett clásicos.
+                </p>
+              </div>
+              <div>
+                <span class="domain-art" aria-hidden="true">🌼 🌸 🫛</span
+                ><button class="btn btn-primary" data-route="plantas">
+                  Explorar plantas →
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="wrap">
+          <div class="section-heading">
+            <div class="eyebrow">TU RUTA DE APRENDIZAJE</div>
+            <h2>Entiende, experimenta y descubre.</h2>
+            <p>
+              La herencia genética no tiene por qué ser complicada. Aprende a tu
+              ritmo con representaciones y resultados fáciles de interpretar.
+            </p>
+          </div>
+          <div class="overview-grid">
+            <article class="card overview-card">
+              <div class="overview-icon">🧬</div>
+              <h3>01. Aprende las bases</h3>
+              <p>
+                Conoce el ADN, los genes, los alelos y los principios de Mendel
+                con ejemplos cotidianos y esquemas visuales.
+              </p>
+              <button class="btn btn-small btn-secondary" data-route="aprende">
+                Comenzar a aprender →
+              </button>
+            </article>
+            <article class="card overview-card">
+              <div class="overview-icon">⚗️</div>
+              <h3>02. Prueba tus hipótesis</h3>
+              <p>
+                Elige los genotipos de dos progenitores, construye un cuadro de
+                Punnett y descubre las probabilidades.
+              </p>
+              <button
+                class="btn btn-small btn-secondary"
+                data-route="laboratorio"
+              >
+                Abrir laboratorio →
+              </button>
+            </article>
+            <article class="card overview-card">
+              <div class="overview-icon">📈</div>
+              <h3>03. Observa la herencia</h3>
+              <p>
+                Crea nuevas generaciones, compara los resultados y demuestra
+                cuánto has aprendido en los cuestionarios.
+              </p>
+              <button
+                class="btn btn-small btn-secondary"
+                data-route="generaciones"
+              >
+                Ver generaciones →
+              </button>
+            </article>
+          </div>
+          <div class="level-band">
+            <div>
+              <h3>Un recorrido para cada nivel</h3>
+              <p>
+                Empieza por los conceptos básicos, avanza hacia los cruces
+                dihíbridos y descubre cómo funcionan los modelos ligados al
+                sexo.
+              </p>
+            </div>
+            <div class="level-tags">
+              <span class="tag">01 Básico</span
+              ><span class="tag amber">02 Intermedio</span
+              ><span class="tag purple">03 Avanzado</span>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="page" id="aprende">
+        <div class="wrap">
+          <div class="section-heading">
+            <div class="eyebrow">BIBLIOTECA INTERACTIVA</div>
+            <h2>Aprende genética, paso a paso.</h2>
+            <p>
+              Explicaciones breves, analogías y ejemplos. Selecciona una lección
+              para descubrir más detalles.
+            </p>
+          </div>
+          <div
+            class="level-filter"
+            role="group"
+            aria-label="Filtrar lecciones por nivel"
+          >
+            <button class="filter-btn active" data-level="todos">
+              Todas las lecciones</button
+            ><button class="filter-btn" data-level="basico">Básico</button
+            ><button class="filter-btn" data-level="intermedio">
+              Intermedio</button
+            ><button class="filter-btn" data-level="avanzado">Avanzado</button>
+          </div>
+          <div class="learn-grid" id="learnGrid">
+            <article class="card learn-card">
+              <span class="tag">Básico</span>
+              <div class="learn-top">
+                <h3>ADN y cromosomas</h3>
+                <div class="learn-icon" aria-hidden="true">🧬</div>
+              </div>
+              <p>
+                El ADN contiene la información biológica y se organiza en
+                cromosomas dentro de las células.
+              </p>
+              <div class="learn-art">
+                <span class="gene-chip">A—T</span
+                ><span class="gene-chip">C—G</span>
+              </div>
+            </article>
+            <article class="card learn-card">
+              <span class="tag">Básico</span>
+              <div class="learn-top">
+                <h3>Genes y alelos</h3>
+                <div class="learn-icon" aria-hidden="true">🔬</div>
+              </div>
+              <p>
+                Un alelo es una variante de un gen. Dos alelos pueden formar,
+                por ejemplo, el genotipo Pp.
+              </p>
+              <div class="learn-art">
+                <span class="gene-chip">P</span><span class="gene-chip">p</span>
+              </div>
+            </article>
+            <article class="card learn-card">
+              <span class="tag amber">Intermedio</span>
+              <div class="learn-top">
+                <h3>Las leyes de Mendel</h3>
+                <div class="learn-icon" aria-hidden="true">📊</div>
+              </div>
+              <p>
+                Los alelos se separan durante la formación de gametos y se
+                recombinan al producir descendientes.
+              </p>
+              <div class="learn-art">
+                <span class="gene-chip">Pp</span
+                ><span style="font-size: 1.4rem">→</span
+                ><span class="gene-chip">P · p</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="page" id="humanos">
+        <div class="wrap">
+          <div class="domain-intro">
+            <div>
+              <span class="eyebrow">GENÉTICA EN PERSONAS</span>
+              <h2>¿Por qué nos parecemos a nuestra familia?</h2>
+              <p>
+                Compartimos variantes de ADN con nuestros familiares, pero cada
+                persona es única. Aquí aprenderás cuáles rasgos se explican
+                mediante modelos sencillos y cuáles necesitan muchos genes para
+                comprenderse.
+              </p>
+              <div class="level-tags" style="margin-top: 17px">
+                <span class="tag purple">Rasgos físicos reales</span
+                ><span class="tag">Simulador humano</span
+                ><span class="tag amber">Sin falsas predicciones</span>
+              </div>
+            </div>
+            <div
+              class="avatar-row"
+              aria-label="Ilustraciones de personas con rasgos variados"
+            >
+              <div class="avatar">
+                <div class="neck"></div>
+                <div class="face"></div>
+                <div class="hair"></div>
+              </div>
+              <div class="avatar">
+                <div class="neck"></div>
+                <div class="face"></div>
+                <div class="hair"></div>
+              </div>
+              <div class="avatar">
+                <div class="neck"></div>
+                <div class="face"></div>
+                <div class="hair"></div>
+              </div>
+            </div>
+          </div>
+          <div class="section-heading">
+            <div class="eyebrow">RASGOS QUE PODEMOS OBSERVAR</div>
+            <h2>Características físicas y su herencia</h2>
+            <p>
+              Toca “Descubrir los genes” en cada tarjeta. Estos rasgos son
+              reales, pero
+              <strong>no podemos determinar porcentajes fiables</strong> del
+              aspecto de un bebé solo por mirar a sus padres.
+            </p>
+          </div>
+          <div id="humanFeatures" class="human-feature-grid">
+            <article class="card feature-card">
+              <div class="feature-symbol" aria-hidden="true">👁️</div>
+              <span class="tag purple">Poligénico</span>
+              <h3>Color de ojos</h3>
+              <p>Marrones, verdes, azules y tonos intermedios.</p>
+            </article>
+            <article class="card feature-card">
+              <div class="feature-symbol" aria-hidden="true">🧑🏽‍🦱</div>
+              <span class="tag purple">Multifactorial</span>
+              <h3>Textura del cabello</h3>
+              <p>Liso, ondulado, rizado y muchas variaciones intermedias.</p>
+            </article>
+            <article class="card feature-card">
+              <div class="feature-symbol" aria-hidden="true">🦰</div>
+              <span class="tag purple">Poligénico</span>
+              <h3>Color del cabello</h3>
+              <p>
+                Negro, castaño, rubio, pelirrojo y combinaciones de
+                pigmentación.
+              </p>
+            </article>
+          </div>
+          <div class="human-takeaway">
+            <strong>Ejemplo familiar:</strong> una persona de ojos marrones y
+            otra de ojos claros pueden tener hijos con distintos colores de
+            ojos, pero no se puede obtener una probabilidad fiable con un cuadro
+            simple de “marrón dominante” y “azul recesivo”. Intervienen
+            múltiples variantes, entre ellas de las regiones de HERC2 y OCA2.
+          </div>
+          <div class="section-heading" style="margin-top: 52px">
+            <div class="eyebrow">LABORATORIO GENÉTICO HUMANO</div>
+            <h2>Ahora sí: calcula cruces humanos reales</h2>
+            <p>
+              Escoge un caso bien estudiado y selecciona los alelos de dos
+              progenitores. El cuadro mostrará genotipos, fenotipos y el
+              procedimiento de cálculo.
+            </p>
+          </div>
+          <div class="human-lab">
+            <aside class="card control-card">
+              <h3>🧬 Configura el cruce</h3>
+              <div class="field">
+                <label for="humanModel">1. Característica genética</label
+                ><select id="humanModel"></select>
+              </div>
+              <div class="model-blurb" id="humanBlurb"></div>
+              <div class="field">
+                <label for="humanParent1"
+                  >2. Progenitor 1 <span id="humanRole1"></span></label
+                ><select id="humanParent1"></select>
+              </div>
+              <div class="field">
+                <label for="humanParent2"
+                  >3. Progenitor 2 <span id="humanRole2"></span></label
+                ><select id="humanParent2"></select>
+              </div>
+              <button class="btn btn-dark" id="humanRun" style="width: 100%">
+                ⚗ Calcular herencia
+              </button>
+              <p class="mini-note" style="margin: 13px 0 0">
+                Ejemplos teóricos con alelos conocidos. La apariencia sola no
+                permite conocer el genotipo de una persona.
+              </p>
+            </aside>
+            <div
+              id="humanOutput"
+              class="results-stack human-result"
+              aria-live="polite"
+            ></div>
+          </div>
+          <div class="card" style="padding: 25px; margin-top: 28px">
+            <div class="eyebrow">FUENTES CIENTÍFICAS</div>
+            <h3>¿Por qué hacemos esta distinción?</h3>
+            <p>
+              El sistema ABO es un modelo de múltiples alelos y codominancia; el
+              gen ABCC11 explica en gran medida las variantes de cerumen;
+              algunas alteraciones de visión rojo-verde siguen herencia ligada
+              al X. En cambio, ojos, cabello, piel y altura no se reducen a un
+              único cuadro de Punnett.
+            </p>
+            <div class="human-source-list">
+              <a
+                href="https://www.ncbi.nlm.nih.gov/books/NBK2267/"
+                target="_blank"
+                rel="noopener"
+                >NIH · Sistema ABO ↗</a
+              ><a
+                href="https://pubmed.ncbi.nlm.nih.gov/16444273/"
+                target="_blank"
+                rel="noopener"
+                >Nature Genetics · ABCC11 ↗</a
+              ><a
+                href="https://medlineplus.gov/spanish/genetica/entender/rasgos/colorojos/"
+                target="_blank"
+                rel="noopener"
+                >MedlinePlus · Color de ojos ↗</a
+              ><a
+                href="https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/color-blindness/causes-color-vision-deficiency"
+                target="_blank"
+                rel="noopener"
+                >NEI · Visión del color ↗</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="page" id="plantas">
+        <div class="wrap">
+          <div class="domain-intro plant-intro">
+            <div>
+              <div class="eyebrow">LABORATORIO VEGETAL</div>
+              <h2>Flores y semillas: la genética de Mendel</h2>
+              <p>
+                Este espacio conserva los ejemplos del laboratorio original.
+                Descubre por qué ciertas flores son púrpuras o blancas y cómo
+                puede cambiar la forma o el color de las semillas.
+              </p>
+            </div>
+            <div
+              style="font-size: 4.8rem; text-align: center"
+              aria-hidden="true"
+            >
+              🌸🌱
+            </div>
+          </div>
+          <div class="section-heading">
+            <div class="eyebrow">EXPERIMENTOS PARA ELEGIR</div>
+            <h2>Selecciona una característica vegetal</h2>
+            <p>
+              Cada experimento tiene gametos, un cuadro de Punnett, porcentajes
+              y explicaciones.
+            </p>
+          </div>
+          <div class="plant-demo-grid" id="plantDemoGrid">
+            <article class="card plant-demo">
+              <span class="tag">Pp × Pp</span>
+              <h3 style="margin-top: 12px">Color de las flores del guisante</h3>
+              <p>
+                Púrpura dominante frente a blanca: el ejemplo clásico de
+                segregación.
+              </p>
+            </article>
+            <article class="card plant-demo">
+              <span class="tag">Rr × Rr</span>
+              <h3 style="margin-top: 12px">Forma de las semillas</h3>
+              <p>Cruce monohíbrido con semillas lisas o rugosas.</p>
+            </article>
+            <article class="card plant-demo">
+              <span class="tag">RrYy × RrYy</span>
+              <h3 style="margin-top: 12px">Dos rasgos a la vez</h3>
+              <p>Forma y color de semillas con distribución independiente.</p>
+            </article>
+          </div>
+          <div class="human-takeaway" style="margin-top: 25px">
+            <strong>Importante:</strong> la flor de boca de dragón se utiliza
+            para explicar dominancia incompleta; no es una variedad del guisante
+            de Mendel. Los cruces dihíbridos presentados asumen que los genes
+            estudiados se distribuyen independientemente.
+          </div>
+        </div>
+      </section>
+
+      <section class="page" id="laboratorio">
+        <div class="wrap">
+          <div class="section-heading">
+            <div class="eyebrow">EXPERIMENTA CON LOS GENES</div>
+            <h2>Laboratorio de cruces genéticos</h2>
+            <p>
+              Elige un modelo, selecciona los dos progenitores y observa cómo se
+              forman los posibles descendientes.
+            </p>
+          </div>
+          <div class="lab-layout">
+            <aside class="card control-card">
+              <h3>⚙️ Configura tu experimento</h3>
+              <div class="field">
+                <label for="modelSelect"
+                  >1. Característica y tipo de herencia</label
+                ><select id="modelSelect">
+                  <option value="flor">Color de flores de guisantes</option>
+                </select>
+              </div>
+              <div class="model-blurb" id="modelBlurb">
+                P = flor púrpura; p = flor blanca. Pp presenta flores púrpuras.
+              </div>
+              <div class="field">
+                <label for="parent1"
+                  ><span class="parent-icon">①</span>2. Progenitor 1
+                  <span id="parent1Role"></span></label
+                ><select id="parent1">
+                  <option value="Pp">Pp</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="parent2"
+                  ><span class="parent-icon">②</span>3. Progenitor 2
+                  <span id="parent2Role"></span></label
+                ><select id="parent2">
+                  <option value="Pp">Pp</option>
+                </select>
+              </div>
+              <div class="control-actions">
+                <button class="btn btn-dark" id="runCross">
+                  ⚗ Realizar cruce</button
+                ><button class="btn btn-secondary" id="resetCross">
+                  ↺ Restablecer
+                </button>
+              </div>
+              <p class="mini-note" style="margin: 16px 0 0">
+                Los porcentajes representan probabilidades teóricas, no
+                resultados garantizados para cada familia.
+              </p>
+            </aside>
+            <div class="results-stack" id="labOutput" aria-live="polite">
+              <article class="card result-card">
+                <span class="tag">Cruce inicial</span>
+                <h3 style="margin-top: 11px">Pp × Pp</h3>
+                <p>
+                  Al cruzar dos progenitores heterocigotos, el resultado teórico
+                  es: 25 % PP, 50 % Pp y 25 % pp.
+                </p>
+                <p class="mini-note">
+                  En dominancia completa, PP y Pp tienen flores púrpuras y pp
+                  tiene flores blancas.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="page" id="modelos">
+        <div class="wrap">
+          <div class="section-heading">
+            <div class="eyebrow">COMPARA Y EXPERIMENTA</div>
+            <h2>Distintas formas de heredar</h2>
+            <p>
+              La dominancia completa no es el único patrón de herencia. Explora
+              otros modelos y observa sus diferencias en el laboratorio.
+            </p>
+          </div>
+          <div class="model-grid" id="modelGrid">
+            <article class="card model-card">
+              <span class="tag">Básico</span>
+              <h3>Dominancia completa</h3>
+              <p>Un alelo dominante determina el fenotipo del heterocigoto.</p>
+            </article>
+            <article class="card model-card">
+              <span class="tag amber">Intermedio</span>
+              <h3>Codominancia</h3>
+              <p>Ambos alelos se expresan en el heterocigoto.</p>
+            </article>
+            <article class="card model-card">
+              <span class="tag purple">Avanzado</span>
+              <h3>Herencia ligada al X</h3>
+              <p>El resultado puede diferir entre personas XX y personas XY.</p>
+            </article>
+          </div>
+          <div class="info-callout" style="margin-top: 22px">
+            <strong>Nota científica:</strong> Los modelos del laboratorio
+            describen características determinadas por uno o dos loci, bajo
+            supuestos específicos. Muchas características reales dependen de
+            múltiples genes, del ambiente y de otros mecanismos.
+          </div>
+        </div>
+      </section>
+      <section class="page" id="generaciones">
+        <div class="wrap">
+          <div class="section-heading">
+            <div class="eyebrow">DEL CRUCE A LA DESCENDENCIA</div>
+            <h2>Simulación de generaciones</h2>
+            <p>
+              Observa los posibles descendientes de un cruce, elige dos de ellos
+              y descubre qué podría ocurrir en la siguiente generación.
+            </p>
+          </div>
+          <div class="generation-controls">
+            <button class="btn btn-dark" id="genStart">
+              ✦ Iniciar desde el último cruce</button
+            ><button class="btn btn-secondary" id="genClear">
+              ↺ Reiniciar generaciones
+            </button>
+          </div>
+          <div class="info-callout" style="margin-bottom: 20px">
+            Cada tarjeta representa
+            <strong>un tipo posible de descendiente</strong> y su probabilidad,
+            no un individuo que necesariamente nació. Al elegirlo como
+            progenitor se calcula un nuevo cruce condicionado a esa elección.
+          </div>
+          <div id="genOutput" class="timeline"></div>
+        </div>
+      </section>
+      <section class="page" id="estadisticas">
+        <div class="wrap">
+          <div class="section-heading">
+            <div class="eyebrow">EXPLORA LOS DATOS</div>
+            <h2>Estadísticas de tus experimentos</h2>
+            <p>
+              Compara las probabilidades del cuadro de Punnett con muestras
+              aleatorias de descendientes simulados.
+            </p>
+          </div>
+          <div class="stats-top" id="metrics"></div>
+          <div class="stats-grid">
+            <div class="card">
+              <h3>Probabilidad teórica vs. muestra</h3>
+              <p class="mini-note">
+                La muestra cambia en cada ejecución. Cuanto mayor es, suele
+                acercarse más a las probabilidades previstas, aunque no hay
+                garantía exacta.
+              </p>
+              <div class="field" style="max-width: 260px">
+                <label for="sampleSize">Número de descendientes simulados</label
+                ><select id="sampleSize">
+                  <option value="20">20</option>
+                  <option value="100" selected>100</option>
+                  <option value="500">500</option>
+                  <option value="1000">1 000</option>
+                </select>
+              </div>
+              <button class="btn btn-dark btn-small" id="sampleBtn">
+                🎲 Generar muestra aleatoria
+              </button>
+              <div class="sample-compare" id="sampleResults"></div>
+              <p class="mini-note" style="margin-top: 15px">
+                <span style="color: #25a98d">▬</span> Teórico &nbsp;
+                <span style="color: #846ad0">▬</span> Muestra simulada
+              </p>
+            </div>
+            <div class="card">
+              <div class="results-intro">
+                <h3 style="margin: 0">Historial de cruces</h3>
+                <button class="btn btn-small btn-secondary" id="clearHistory">
+                  Borrar historial
+                </button>
+              </div>
+              <p class="mini-note" style="margin-top: 7px">
+                Se guarda únicamente en este navegador.
+              </p>
+              <div id="historyList" class="history-list"></div>
+            </div>
+          </div>
+          <div
+            class="card"
+            style="padding: 24px; margin-top: 19px"
+            id="populationCard"
+          >
+            <div class="results-intro">
+              <div>
+                <span class="tag purple">Nivel avanzado</span>
+                <h3 style="margin: 11px 0 4px">
+                  Explora una población idealizada
+                </h3>
+                <p class="mini-note">
+                  Modelo de Hardy-Weinberg para un locus autosómico con dos
+                  alelos A y a.
+                </p>
+              </div>
+              <span class="pill">p² + 2pq + q² = 1</span>
+            </div>
+            <div class="distribution-grid" style="margin-top: 15px">
+              <div>
+                <div class="field">
+                  <label for="alleleFreq"
+                    >Frecuencia del alelo A:
+                    <strong id="popFreqLabel">p = 0,50</strong></label
+                  ><input
+                    id="alleleFreq"
+                    type="range"
+                    min="0"
+                    max="1"
+                    step="0.05"
+                    value="0.5"
+                    style="width: 100%; accent-color: #18a997"
+                  />
+                  <div class="results-intro">
+                    <span class="mini-note">A: p</span
+                    ><span class="mini-note">a: q = 1 − p</span>
+                  </div>
+                </div>
+                <div class="field">
+                  <label for="popSize">Tamaño de muestra simulada</label
+                  ><select id="popSize">
+                    <option value="100">100 individuos</option>
+                    <option value="500" selected>500 individuos</option>
+                    <option value="1000">1 000 individuos</option>
+                  </select>
+                </div>
+                <button class="btn btn-dark btn-small" id="popGenerate">
+                  🎲 Simular una población
+                </button>
+                <p class="mini-note" style="margin-top: 14px">
+                  Supone apareamiento aleatorio y ausencia de selección,
+                  mutación y migración en el modelo teórico, entre otras
+                  condiciones. Una muestra finita puede desviarse de las
+                  proporciones esperadas.
+                </p>
+              </div>
+              <div><div id="popOutput"></div></div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="page" id="evaluacion">
+        <div class="wrap">
+          <div class="quiz-layout">
+            <div class="section-heading">
+              <div class="eyebrow">PON A PRUEBA TU APRENDIZAJE</div>
+              <h2>¿Qué tanto sabes de genética?</h2>
+              <p>
+                Responde, revisa las explicaciones y vuelve a intentarlo. Hay
+                preguntas sobre genes, cuadros de Punnett y herencia.
+              </p>
+            </div>
+            <div
+              class="quiz-levels"
+              role="group"
+              aria-label="Nivel del cuestionario"
+            >
+              <button class="filter-btn active" data-quiz-level="basico">
+                Básico</button
+              ><button class="filter-btn" data-quiz-level="intermedio">
+                Intermedio</button
+              ><button class="filter-btn" data-quiz-level="avanzado">
+                Avanzado
+              </button>
+            </div>
+            <div class="card quiz-box" id="quizOutput" aria-live="polite"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="footer-inner">
+        <div>
+          <div class="brand" style="font-size: 1.04rem; margin-bottom: 9px">
+            <span
+              class="brand-icon"
+              style="height: 29px; width: 29px; border-radius: 9px"
+              >⌁</span
+            >
+            genética<small>lab</small>
+          </div>
+          <p>
+            Ciencia clara, aprendizaje activo
+          </p>
+        </div>
+        <p>
+          Basado en principios de genética mendeliana y extensiones clásicas ·
+          <a
+            href="https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance"
+            target="_blank"
+            rel="noopener"
+            style="color: #b8e978"
+            >OpenStax</a
+          >
+          ·
+          <a
+            href="https://www.genome.gov/genetics-glossary"
+            target="_blank"
+            rel="noopener"
+            style="color: #b8e978"
+            >NHGRI</a
+          >
+        </p>
+      </div>
+    </footer>
+    <script src="js/app.js"></script>
+  </body>
+</html>

@@ -260,6 +260,11 @@
               para descubrir más detalles.
             </p>
           </div>
+          <div class="curriculum-head">
+            <span class="tag">8 temas del curso</span>
+            <p>Los conceptos ya estudiados se conservan. Usa este recorrido para ir directamente a la lección o a una experiencia del laboratorio.</p>
+          </div>
+          <div class="curriculum-grid" id="temarioGrid" aria-label="Temario organizado en ocho temas"></div>
           <div
             class="level-filter"
             role="group"
@@ -544,6 +549,13 @@
               forman los posibles descendientes.
             </p>
           </div>
+          <div class="lab-shortcuts" aria-label="Accesos a nuevas simulaciones">
+            <span>Explorar también:</span>
+            <button type="button" data-practice="duplicacion">🧬 ADN y proteínas</button>
+            <button type="button" data-practice="mutacion">⚡ Mutaciones</button>
+            <button type="button" data-practice="cromosomas">🔬 Cromosomas</button>
+            <button type="button" data-practice="ingenieria">🧪 Ingeniería genética</button>
+          </div>
           <div class="lab-layout">
             <aside class="card control-card">
               <h3>⚙️ Configura tu experimento</h3>
@@ -599,6 +611,83 @@
                 </p>
               </article>
             </div>
+          </div>
+
+          <div class="molecular-section" id="molecularSection">
+            <div class="section-heading">
+              <div class="eyebrow">NUEVOS EXPERIMENTOS · TEMAS 2, 5, 6, 7 Y 8</div>
+              <h2>Laboratorio molecular y de cromosomas</h2>
+              <p>Además de los cruces de Mendel, ahora puedes explorar cómo se copia y expresa el ADN, observar cambios genéticos y conocer aplicaciones de la ingeniería genética.</p>
+            </div>
+            <div class="molecular-tabs" role="tablist" aria-label="Experimentos de biología molecular">
+              <button type="button" class="molecular-tab active" data-mol-tab="adn" role="tab" aria-selected="true" aria-controls="mol-adn">🧬 ADN y proteínas</button>
+              <button type="button" class="molecular-tab" data-mol-tab="mutacion" role="tab" aria-selected="false" aria-controls="mol-mutacion">⚡ Mutaciones</button>
+              <button type="button" class="molecular-tab" data-mol-tab="cromosomas" role="tab" aria-selected="false" aria-controls="mol-cromosomas">🔬 Cromosomas</button>
+              <button type="button" class="molecular-tab" data-mol-tab="ingenieria" role="tab" aria-selected="false" aria-controls="mol-ingenieria">🧪 Ingeniería genética</button>
+            </div>
+            <div class="molecular-panel active" id="mol-adn" role="tabpanel">
+              <div class="molecular-layout">
+                <aside class="card molecular-controls">
+                  <span class="tag">Temas 5 y 6</span>
+                  <h3>ADN → ARN → proteína</h3>
+                  <p>Escribe una hebra de ADN molde en sentido <strong>3′→5′</strong>. El simulador obtendrá la hebra complementaria, el ARNm y los codones.</p>
+                  <div class="field"><label for="dnaTemplate">ADN molde (A, T, C, G)</label><input id="dnaTemplate" maxlength="60" value="TACCGATTAACT" autocomplete="off" spellcheck="false" aria-describedby="dnaHint" /></div>
+                  <p class="mini-note" id="dnaHint">Ejemplo inicial: TAC · CGA · TTA · ACT</p>
+                  <div class="field"><label for="dnaStage">Proceso que deseo investigar</label>
+                    <select id="dnaStage"><option value="duplicacion">1. Duplicación del ADN</option><option value="transcripcion">2. Transcripción a ARN</option><option value="traduccion">3. Traducción y código genético</option></select>
+                  </div>
+                  <button class="btn btn-dark" id="dnaRun" type="button">▶ Simular proceso</button>
+                  <button class="btn btn-secondary btn-small" id="dnaReset" type="button">↺ Ejemplo inicial</button>
+                </aside>
+                <div class="card molecular-output" id="dnaOutput" aria-live="polite"></div>
+              </div>
+              <div class="info-callout warn molecular-caution">Modelo didáctico con una secuencia corta y un marco de lectura definido. En células reales intervienen muchas enzimas; el ARN de genes eucariotas puede pasar por procesamiento y no toda secuencia se traduce a una proteína.</div>
+            </div>
+            <div class="molecular-panel" id="mol-mutacion" role="tabpanel" hidden>
+              <div class="molecular-layout">
+                <aside class="card molecular-controls">
+                  <span class="tag purple">Tema 7</span><h3>Explora las mutaciones</h3>
+                  <p>Compara una secuencia de ADN codificante con una versión modificada. Luego observa si cambia su traducción.</p>
+                  <div class="field"><label for="mutationDna">ADN codificante, 5′→3′</label><input id="mutationDna" maxlength="60" value="ATGGCTAATTGA" autocomplete="off" spellcheck="false" /></div>
+                  <div class="field"><label for="mutationKind">Tipo de cambio</label><select id="mutationKind">
+                    <optgroup label="Mutaciones en la secuencia"><option value="sustitucion">Sustitución de una base</option><option value="insercion">Inserción de una base</option><option value="delecion">Deleción de una base</option></optgroup>
+                    <optgroup label="Alteraciones cromosómicas"><option value="cromo_delecion">Deleción de un segmento</option><option value="cromo_duplicacion">Duplicación de un segmento</option><option value="cromo_inversion">Inversión de un segmento</option><option value="cromo_translocacion">Translocación recíproca</option></optgroup>
+                    <optgroup label="Cambios en número cromosómico"><option value="gen_trisomia">Trisomía (tres copias)</option><option value="gen_monosomia">Monosomía (una copia)</option></optgroup>
+                  </select></div>
+                  <button class="btn btn-dark" id="mutationRun" type="button">▶ Comparar cambios</button>
+                  <p class="mini-note">Los cambios son ejemplos simbólicos, no representan un diagnóstico.</p>
+                </aside>
+                <div class="card molecular-output" id="mutationOutput" aria-live="polite"></div>
+              </div>
+              <div class="card mutagen-card"><h3>¿Qué son los agentes mutagénicos?</h3><p>Son factores que pueden aumentar la frecuencia de cambios en el material genético: <strong>físicos</strong> (por ejemplo, radiación ultravioleta e ionizante), <strong>químicos</strong> (algunas sustancias que dañan el ADN) y ciertos <strong>agentes biológicos</strong>. También aparecen mutaciones espontáneas. No todas las mutaciones son dañinas y los mecanismos de reparación pueden corregir muchos daños.</p></div>
+            </div>
+            <div class="molecular-panel" id="mol-cromosomas" role="tabpanel" hidden>
+              <div class="molecular-layout">
+                <aside class="card molecular-controls">
+                  <span class="tag">Tema 2</span><h3>Cromosomas y gametos</h3>
+                  <p>Elige el genotipo de un individuo para observar cómo sus dos alelos se separan durante la formación de gametos.</p>
+                  <div class="field"><label for="chromosomeGenotype">Genotipo de un locus autosómico</label><select id="chromosomeGenotype"><option>PP</option><option selected>Pp</option><option>pp</option></select></div>
+                  <button class="btn btn-dark" type="button" id="chromosomeRun">▶ Separar alelos</button>
+                  <button class="btn btn-secondary btn-small" type="button" id="chromosomeTryCross">Practicar cruce Pp × Pp →</button>
+                </aside>
+                <div class="card molecular-output" id="chromosomeOutput" aria-live="polite"></div>
+              </div>
+              <div class="human-takeaway"><strong>Teoría cromosómica:</strong> los genes están situados en cromosomas. La separación de cromosomas homólogos en la meiosis explica la segregación de sus alelos; genes cercanos en el mismo cromosoma pueden heredarse juntos. Para experimentar con herencia ligada al X en moscas o en humanos, utiliza los modelos ya disponibles en el laboratorio de cruces.</div>
+              <div class="control-actions" style="margin-top:17px"><button type="button" class="btn btn-secondary btn-small" data-go-genetic-mode="x">🪰 Ligada al X en animales →</button><button type="button" class="btn btn-secondary btn-small" data-go-genetic-mode="xhumana">🧑 Ligada al X en humanos →</button></div>
+            </div>
+            <div class="molecular-panel" id="mol-ingenieria" role="tabpanel" hidden>
+              <div class="molecular-layout">
+                <aside class="card molecular-controls">
+                  <span class="tag purple">Tema 8</span><h3>Ingeniería genética en la vida real</h3>
+                  <p>Selecciona una aplicación para observar qué busca conseguir, cómo funciona a grandes rasgos y cuáles son sus límites.</p>
+                  <div class="field"><label for="engineeringCase">Aplicación</label><select id="engineeringCase"><option value="insulina">Producción de insulina recombinante</option><option value="agricultura">Cultivos con características modificadas</option><option value="terapia">Terapia génica somática</option></select></div>
+                  <div class="engineering-actions"><button class="btn btn-dark" type="button" id="engineeringRun" aria-controls="engineeringJourney" aria-expanded="false">▶ Explorar aplicación</button><button class="btn btn-secondary btn-small" type="button" id="engineeringPrev" hidden>← Paso anterior</button></div>
+                </aside>
+                <div class="card molecular-output" id="engineeringOutput" aria-live="polite"></div>
+              </div>
+              <div class="info-callout warn molecular-caution">La ingeniería genética utiliza distintas tecnologías y procesos regulados. Esta actividad explica sus objetivos y etapas a nivel conceptual; no es un protocolo experimental ni una guía médica.</div>
+            </div>
+            <div class="sources molecule-sources"><strong>Para profundizar:</strong> <a href="https://openstax.org/books/biology-2e/pages/13-1-chromosomal-theory-and-genetic-linkage" target="_blank" rel="noopener">Teoría cromosómica · OpenStax</a> · <a href="https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits" target="_blank" rel="noopener">Herencia no mendeliana · OpenStax</a> · <a href="https://www.genome.gov/genetics-glossary" target="_blank" rel="noopener">Glosario NHGRI</a></div>
           </div>
         </div>
       </section>
@@ -839,5 +928,6 @@
       </div>
     </footer>
     <script src="app.js"></script>
+    <script src="ampliacion.js"></script>
   </body>
 </html>

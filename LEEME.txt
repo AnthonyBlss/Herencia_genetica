@@ -1,0 +1,46 @@
+GENÉTICA LAB · MINIJUEGOS INTERACTIVOS
+========================================
+
+Esta actualización adapta la sección Juegos de Genética Lab a actividades
+que requieren manipular piezas, descubrir parejas, clasificar, ordenar y
+construir secuencias. La referencia Educaplay se utilizó únicamente para
+inspirar las mecánicas didácticas: el diseño y el código son propios.
+
+JUEGOS
+1. Jardín de Mendel: completa un cuadro de Punnett y clasifica fenotipos.
+2. Estación de cromosomas: clasifica genotipos y construye gametos.
+3. Memoria de alelos: voltea cartas y relaciona cada concepto con su ejemplo.
+4. Ruta del cromosoma X: completa cruces y diferencia tipos de herencia.
+5. Fábrica del ADN: completa bases de duplicación y transcripción.
+6. Construye una proteína: une codones con aminoácidos.
+7. Laboratorio de mutaciones: clasifica evidencias y agentes mutagénicos.
+8. Ordena la biotecnología: organiza un proceso conceptual y sus aplicaciones.
+
+CAMBIOS REALIZADOS SOBRE LA VERSIÓN PREVIA
+- MODIFICADO index.html: se actualiza el texto de la sección Juegos.
+- REEMPLAZADO juegos.js: motor de minijuegos y actividades.
+- REEMPLAZADO juegos.css: estilo adaptativo de los juegos.
+- SIN CAMBIOS app.js, ampliacion.js, styles.css y favicon.svg.
+
+CÓMO USAR EN VS CODE
+1. Haz copia de seguridad de la carpeta actual.
+2. Descomprime el ZIP y copia los archivos a tu carpeta Herencia Genética.
+3. Abre index.html en un navegador (Chrome, Edge, Firefox).
+4. En el menú, selecciona Juegos y elige un tema.
+
+También se entrega un solo archivo HTML con todo integrado para abrirlo
+sin instalar nada. En la versión de VS Code debes mantener los archivos
+separados. El progreso se guarda localmente en el navegador.
+
+CÓMO JUGAR
+- En computadora: pulsa una ficha y después su destino; también puedes
+  arrastrar en cuadros y tarjetas de clasificación.
+- En celular: usa los toques, sin necesidad de arrastrar.
+- En el juego de memoria: descubre parejas de concepto y ejemplo.
+- En el juego de orden: usa las flechas para reorganizar los pasos.
+- Puedes pedir pistas y reintentar sin tener que reiniciar todo.
+
+NOTA CIENTÍFICA
+Las simulaciones son esquemas educativos. Los porcentajes mendelianos son
+probabilidades teóricas, no predicciones exactas de rasgos humanos complejos.
+Las aplicaciones de ingeniería genética se explican conceptualmente.

@@ -271,7 +271,7 @@ function renderQuiz(){
  else $('#quizNext').onclick=()=>{STATE.quizIndex++;STATE.quizAnswer=null;renderQuiz()};
 }
 function resetQuiz(){STATE.quizIndex=0;STATE.quizCorrect=0;STATE.quizAnswer=null}
-const pages=new Set(['inicio','aprende','humanos','plantas','laboratorio','modelos','generaciones','estadisticas','evaluacion']);
+const pages=new Set(['inicio','aprende','juegos','humanos','plantas','laboratorio','modelos','generaciones','estadisticas','evaluacion']);
 function go(page){
  if(!pages.has(page))return;
  $$('.page').forEach(el=>el.classList.toggle('active',el.id===page));

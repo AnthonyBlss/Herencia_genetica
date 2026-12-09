@@ -15,7 +15,7 @@
     {n:7,title:'Las mutaciones',desc:'Cambios génicos, cromosómicos, genómicos y mutágenos.',lesson:'Mutaciones y agentes mutagénicos',lab:'mutacion'},
     {n:8,title:'Ingeniería genética',desc:'Aplicaciones científicas y terapia génica.',lesson:'Ingeniería genética y terapia génica',lab:'ingenieria'}
   ];
-  one('#temarioGrid').innerHTML = TOPICS.map(t => `<article class="curriculum-card"><span class="curriculum-num">TEMA ${t.n.toString().padStart(2,'0')}</span><h3>${esc(t.title)}</h3><p>${esc(t.desc)}</p><div class="curriculum-actions"><button type="button" data-lesson-title="${esc(t.lesson)}">📖 Ver lección</button><button type="button" data-practice="${esc(t.lab)}">⚗ Practicar</button></div></article>`).join('');
+  one('#temarioGrid').innerHTML = TOPICS.map(t => `<article class="curriculum-card"><span class="curriculum-num">TEMA ${t.n.toString().padStart(2,'0')}</span><h3>${esc(t.title)}</h3><p>${esc(t.desc)}</p><div class="curriculum-actions"><button type="button" data-lesson-title="${esc(t.lesson)}">📖 Ver lección</button><button type="button" data-practice="${esc(t.lab)}">⚗ Practicar</button><button type="button" class="curriculum-play" data-game="${t.n}">🎮 Jugar</button></div></article>`).join('');
   all('[data-lesson-title]').forEach(b => b.addEventListener('click', () => {
     STATE.lessonLevel='todos';all('[data-level]').forEach(x=>x.classList.toggle('active',x.dataset.level==='todos'));
     renderLessons();

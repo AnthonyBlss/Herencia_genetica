@@ -8,6 +8,7 @@
     <link rel="icon" type="image/svg+xml" href="favicon.svg" />
     <link rel="shortcut icon" href="favicon.svg" />
     <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="juegos.css" />
   </head>
   <body>
     <header class="site-nav">
@@ -43,6 +44,7 @@
         <nav class="nav-items" id="navItems" aria-label="Navegación principal">
           <button class="nav-link active" data-route="inicio">Inicio</button
           ><button class="nav-link" data-route="aprende">Aprende</button
+          ><button class="nav-link" data-route="juegos">🎮 Juegos</button
           ><button class="nav-link" data-route="humanos">
             🧑 Genética humana</button
           ><button class="nav-link" data-route="plantas">
@@ -78,7 +80,9 @@
               <div class="hero-actions">
                 <button class="btn btn-primary" data-route="laboratorio">
                   ⚗ Ir al laboratorio <span aria-hidden="true">→</span></button
-                ><button class="btn btn-outline" data-route="humanos">
+                ><button class="btn btn-outline" data-route="juegos">
+                  🎮 Aprender jugando
+                </button><button class="btn btn-outline" data-route="humanos">
                   🧑 Explorar genética humana
                 </button>
               </div>
@@ -324,6 +328,25 @@
               </div>
             </article>
           </div>
+        </div>
+      </section>
+
+      <!-- Taller de juegos: ocho misiones con mecánicas distintas y acceso a las lecciones. -->
+      <section class="page" id="juegos" aria-labelledby="juegosHeading">
+        <div class="wrap">
+          <div class="section-heading">
+            <div class="eyebrow">🎮 APRENDE JUGANDO</div>
+            <h2 id="juegosHeading">Ocho misiones para entender la genética</h2>
+            <p>Construye cuadros genéticos, une parejas en un juego de memoria, ordena procesos y clasifica descubrimientos. Arrastra las fichas o tócales desde tu celular; cada acierto incluye una explicación. No necesitas registrarte.</p>
+          </div>
+
+          <div class="games-overview" id="gamesOverview" aria-live="polite"></div>
+          <div class="game-topic-grid" id="gameTopicGrid" aria-label="Selecciona una misión educativa"></div>
+
+          <div class="game-main" id="gameMain" tabindex="-1">
+            <div class="card game-empty">Selecciona una misión para comenzar.</div>
+          </div>
+          <p class="game-science-note">🔎 Estos juegos representan modelos simplificados de enseñanza. Las probabilidades son teóricas y no predicen con certeza las características de una persona o de un descendiente.</p>
         </div>
       </section>
 
@@ -929,5 +952,6 @@
     </footer>
     <script src="app.js"></script>
     <script src="ampliacion.js"></script>
+    <script src="juegos.js"></script>
   </body>
 </html>
